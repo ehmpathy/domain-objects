@@ -12,11 +12,11 @@ importers:
         specifier: ^4.1.2
         version: 4.1.2
       helpful-errors:
-        specifier: 1.7.5
-        version: 1.7.5
+        specifier: 1.7.7
+        version: 1.7.7
       type-fns:
-        specifier: 1.21.4
-        version: 1.21.4
+        specifier: 1.22.0
+        version: 1.22.0
       uuid-fns:
         specifier: ^1.1.3
         version: 1.1.3
@@ -3547,6 +3547,10 @@ packages:
     resolution: {integrity: sha512-zffDwO3y0+wMcj3pM9Ro3QmFlvHScc1Q0VlZsl0HJiLjuMTiv4XVjOGRw2YQD55/yGI3Bf3RTh0nW1azu/id/A==}
     engines: {node: '>=8.0.0'}
 
+  helpful-errors@1.7.7:
+    resolution: {integrity: sha512-5WRUTMYO2P3F8j/mhijR8d9UWBEcn0aoCk+BSDGNVIBuZC6SAlQMRQS+uaoc8AQ+areyQeWU1YYqGZuEXHZSGA==}
+    engines: {node: '>=8.0.0'}
+
   homedir-polyfill@1.0.3:
     resolution: {integrity: sha512-eSmmWE5bZTK2Nou4g0AI3zZ9rswp7GRKoKXS1BLUkvPviOqs4YTN1djQIqrXy9k5gEtdLPy86JjRwsNM9tnDcA==}
     engines: {node: '>=0.10.0'}
@@ -5149,6 +5153,10 @@ packages:
 
   type-fns@1.21.4:
     resolution: {integrity: sha512-3ti8HickhdL1f633E95jlnBhdT/rXjQdFwHiaF3Yw88+3lRsiM3b36FZY5lNgMH8JIS9W5j1yLn8+h1m0sYd/Q==}
+    engines: {node: '>=8.0.0'}
+
+  type-fns@1.22.0:
+    resolution: {integrity: sha512-PFOcXQOkV/VyXqtZxAhf8l6wUMw4qgNjLh+G1ZTwNFSDufbiboKD7b4cNSyoBxz2juDhxUDFNn2Nu+8jBgFBHQ==}
     engines: {node: '>=8.0.0'}
 
   typescript@5.4.5:
@@ -9613,8 +9621,8 @@ snapshots:
       '@types/yup': 0.29.14
       change-case: 4.1.2
       cross-sha256: 1.2.0
-      helpful-errors: 1.7.5
-      type-fns: 1.21.4
+      helpful-errors: 1.7.7
+      type-fns: 1.22.0
 
   domain-objects@0.31.10:
     dependencies:
@@ -10171,6 +10179,8 @@ snapshots:
   helpful-errors@1.7.5:
     dependencies:
       type-fns: 1.21.2
+
+  helpful-errors@1.7.7: {}
 
   homedir-polyfill@1.0.3:
     dependencies:
@@ -11817,7 +11827,7 @@ snapshots:
       '@ehmpathy/error-fns': 1.3.7
       '@ehmpathy/uni-time': 1.9.1
       domain-glossary-procedure: 1.0.0
-      type-fns: 1.21.4
+      type-fns: 1.22.0
 
   simple-log-methods@0.6.12:
     dependencies:
@@ -12154,25 +12164,29 @@ snapshots:
 
   type-fns@1.20.2:
     dependencies:
-      helpful-errors: 1.7.5
+      helpful-errors: 1.7.7
 
   type-fns@1.21.0:
     dependencies:
-      helpful-errors: 1.7.5
+      helpful-errors: 1.7.7
 
   type-fns@1.21.2:
     dependencies:
       domain-objects: 0.31.10
-      helpful-errors: 1.7.5
+      helpful-errors: 1.7.7
 
   type-fns@1.21.3:
     dependencies:
       domain-objects: 0.31.10
-      helpful-errors: 1.7.5
+      helpful-errors: 1.7.7
 
   type-fns@1.21.4:
     dependencies:
       domain-objects: 0.31.10
+      helpful-errors: 1.7.7
+
+  type-fns@1.22.0:
+    dependencies:
       helpful-errors: 1.7.5
 
   typescript@5.4.5: {}
@@ -12311,7 +12325,7 @@ snapshots:
       serde-fns: 1.3.1
       simple-in-memory-cache: 0.4.2
       simple-on-disk-cache: 1.8.1(with-simple-cache@0.15.1)
-      type-fns: 1.21.4
+      type-fns: 1.22.0
 
   with-simple-cache@0.16.1:
     dependencies:
@@ -12363,7 +12377,7 @@ snapshots:
       serde-fns: 1.3.1
       simple-in-memory-cache: 0.4.2
       simple-on-disk-cache: 1.8.1(with-simple-cache@0.15.1)
-      type-fns: 1.21.4
+      type-fns: 1.22.0
       visualogic: 1.3.3
     transitivePeerDependencies:
       - with-simple-cache
