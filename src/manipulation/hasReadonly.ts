@@ -5,10 +5,10 @@ import {
   withAssure,
 } from 'type-fns';
 
-import type { DomainEntity } from '@src/instantiation/DomainEntity';
-import type { DomainObject } from '@src/instantiation/DomainObject';
-import { isOfDomainEntity } from '@src/instantiation/inherit/isOfDomainEntity';
-import { isOfDomainObject } from '@src/instantiation/inherit/isOfDomainObject';
+import type { DomainEntity } from '@/src/instantiation/DomainEntity';
+import type { DomainObject } from '@/src/instantiation/DomainObject';
+import { isOfDomainEntity } from '@/src/instantiation/inherit/isOfDomainEntity';
+import { isOfDomainObject } from '@/src/instantiation/inherit/isOfDomainObject';
 
 import { DomainObjectMetadataMustBeDefinedError } from './DomainObjectMetadataMustBeDefinedError';
 import type { ConstructorOf, HasReadonly } from './HasReadonly.type';

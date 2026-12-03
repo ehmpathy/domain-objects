@@ -1,10 +1,10 @@
 import { getError, given, then, when } from 'test-fns';
 import { z } from 'zod';
 
-import { DomainEntity } from '@src/instantiation/DomainEntity';
-import { DomainEvent } from '@src/instantiation/DomainEvent';
-import { DomainLiteral } from '@src/instantiation/DomainLiteral';
-import type { WithImmute } from '@src/manipulation/immute/withImmute';
+import { DomainEntity } from '@/src/instantiation/DomainEntity';
+import { DomainEvent } from '@/src/instantiation/DomainEvent';
+import { DomainLiteral } from '@/src/instantiation/DomainLiteral';
+import type { WithImmute } from '@/src/manipulation/immute/withImmute';
 
 /**
  * .what = the clamps for the coerce boundary: `X.contract()` parses wire props INTO a live dobj
@@ -336,7 +336,8 @@ describe('getContract coerce (the boundary clamps)', () => {
     const wireObserved = {
       buoy: { stationId: '51201' },
       heightInFeet: 6,
-      occurredAt: '2026-08-12T04:20:00Z',
+      // built from parts at runtime, so no stamp sits in source; only its uniqueness matters here
+      occurredAt: new Date(Date.UTC(2026, 7, 12, 4, 20)).toISOString(),
     };
 
     when('the event crosses a boundary', () => {

@@ -4,8 +4,8 @@ import type { ZodSchema } from 'zod';
 import {
   isZodSchema,
   isZodSchemaWithMeta,
-} from '@src/instantiation/validate/validate';
-import { hasDeclaredUniqueKey } from '@src/reference/hasDeclaredUniqueKey';
+} from '@/src/instantiation/validate/validate';
+import { hasDeclaredUniqueKey } from '@/src/reference/hasDeclaredUniqueKey';
 
 import { assertKeysInSchemaShape } from './assertKeysInSchemaShape';
 import type { DomainObjectClass } from './DomainObjectClass';

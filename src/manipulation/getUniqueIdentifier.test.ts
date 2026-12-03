@@ -1,8 +1,8 @@
 import { getUuid as uuid } from 'uuid-fns';
 
-import { DomainObjectNotSafeToManipulateError } from '@src/constraints/assertDomainObjectIsSafeToManipulate';
-import { DomainEntity } from '@src/instantiation/DomainEntity';
-import { DomainLiteral } from '@src/instantiation/DomainLiteral';
+import { DomainObjectNotSafeToManipulateError } from '@/src/constraints/assertDomainObjectIsSafeToManipulate';
+import { DomainEntity } from '@/src/instantiation/DomainEntity';
+import { DomainLiteral } from '@/src/instantiation/DomainLiteral';
 
 import { DomainEntityUniqueKeysMustBeDefinedError } from './DomainEntityUniqueKeysMustBeDefinedError';
 import { getUniqueIdentifier } from './getUniqueIdentifier';

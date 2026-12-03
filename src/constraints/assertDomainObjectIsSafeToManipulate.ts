@@ -1,7 +1,7 @@
 import { MalfunctionError } from 'helpful-errors';
 
-import type { DomainObject } from '@src/instantiation/DomainObject';
-import { isOfDomainObject } from '@src/instantiation/inherit/isOfDomainObject';
+import type { DomainObject } from '@/src/instantiation/DomainObject';
+import { isOfDomainObject } from '@/src/instantiation/inherit/isOfDomainObject';
 
 // .why = an undeclared nested domain object is a developer misconfiguration of the class (the fix is
 //   to add `static nested`), not a caller's bad input — so it is a MalfunctionError (exit 1, http 500)

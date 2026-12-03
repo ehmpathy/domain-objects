@@ -5,12 +5,12 @@ import { z } from 'zod';
 
 // import the published type from the package barrel (not the internal file) so these
 // conformance tests also verify the deliverable: the type is reachable from the public api
-import type { DomainObjectPragmaRef } from '@src/index';
-import { DomainEntity } from '@src/instantiation/DomainEntity';
-import { DomainLiteral } from '@src/instantiation/DomainLiteral';
-import { DomainObject } from '@src/instantiation/DomainObject';
-import { refByPrimary } from '@src/reference/refByPrimary';
-import { refByUnique } from '@src/reference/refByUnique';
+import type { DomainObjectPragmaRef } from '@/src/index';
+import { DomainEntity } from '@/src/instantiation/DomainEntity';
+import { DomainLiteral } from '@/src/instantiation/DomainLiteral';
+import { DomainObject } from '@/src/instantiation/DomainObject';
+import { refByPrimary } from '@/src/reference/refByPrimary';
+import { refByUnique } from '@/src/reference/refByUnique';
 
 /**
  * .what = emits a schema's json-schema on the input face, the one face every emit uses

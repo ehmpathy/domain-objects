@@ -1,6 +1,6 @@
-import type { DomainObjectShape } from '@src/instantiation/DomainObjectShape';
+import type { DomainObjectShape } from '@/src/instantiation/DomainObjectShape';
 
-export type { DomainObjectShape } from '@src/instantiation/DomainObjectShape';
+export type { DomainObjectShape } from '@/src/instantiation/DomainObjectShape';
 
 /**
  * .what = the static-side shape of a domain object class that can be referenced by key

@@ -1,4 +1,4 @@
-import type { SchemaOptions } from '@src/instantiation/validate/validate';
+import type { SchemaOptions } from '@/src/instantiation/validate/validate';
 
 /**
  * .what = the static-metadata view of a domain object class, by the statics `.contract()` /

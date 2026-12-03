@@ -1,5 +1,5 @@
-import { DomainEntity } from '@src/instantiation/DomainEntity';
-import type { RefByUnique } from '@src/instantiation/RefByUnique';
+import { DomainEntity } from '@/src/instantiation/DomainEntity';
+import type { RefByUnique } from '@/src/instantiation/RefByUnique';
 
 import { refByUnique } from './refByUnique';
 

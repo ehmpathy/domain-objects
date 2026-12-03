@@ -1,6 +1,6 @@
-import { DomainEntity } from '@src/instantiation/DomainEntity';
-import type { RefByPrimary } from '@src/instantiation/RefByPrimary';
-import type { RefByUnique } from '@src/instantiation/RefByUnique';
+import { DomainEntity } from '@/src/instantiation/DomainEntity';
+import type { RefByPrimary } from '@/src/instantiation/RefByPrimary';
+import type { RefByUnique } from '@/src/instantiation/RefByUnique';
 
 import { isRefByPrimary } from './isRefByPrimary';
 

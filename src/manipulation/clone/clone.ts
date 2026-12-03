@@ -1,4 +1,4 @@
-import type { DomainObjectShape } from '@src/instantiation/DomainObjectShape';
+import type { DomainObjectShape } from '@/src/instantiation/DomainObjectShape';
 
 // todo: expose via type-fns
 type DeepPartial<T> = {

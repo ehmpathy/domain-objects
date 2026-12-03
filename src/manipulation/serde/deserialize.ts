@@ -3,8 +3,8 @@ import { MalfunctionError } from 'helpful-errors';
 import type {
   DomainObject,
   DomainObjectInstantiationOptions,
-} from '@src/instantiation/DomainObject';
-import type { WithImmute } from '@src/manipulation/immute/withImmute';
+} from '@/src/instantiation/DomainObject';
+import type { WithImmute } from '@/src/manipulation/immute/withImmute';
 
 // .why = a class absent from the deserialize context is a developer setup bug (the fix is to register
 //   the class via `with`), not a caller's bad input — so it is a MalfunctionError (exit 1, http 500)

@@ -1,4 +1,4 @@
-import { DomainEntity } from '@src/instantiation/DomainEntity';
+import { DomainEntity } from '@/src/instantiation/DomainEntity';
 
 import type { RefKeysUnique } from './RefKeysUnique';
 

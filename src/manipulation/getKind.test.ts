@@ -1,9 +1,9 @@
 import { given, then, when } from 'test-fns';
 
-import { DomainEntity } from '@src/instantiation/DomainEntity';
-import { DomainEvent } from '@src/instantiation/DomainEvent';
-import { DomainLiteral } from '@src/instantiation/DomainLiteral';
-import { DomainObject } from '@src/instantiation/DomainObject';
+import { DomainEntity } from '@/src/instantiation/DomainEntity';
+import { DomainEvent } from '@/src/instantiation/DomainEvent';
+import { DomainLiteral } from '@/src/instantiation/DomainLiteral';
+import { DomainObject } from '@/src/instantiation/DomainObject';
 
 import { getKind } from './getKind';
 

@@ -1,6 +1,6 @@
 import { given, then } from 'test-fns';
 
-import { DomainEntity } from '@src/instantiation/DomainEntity';
+import { DomainEntity } from '@/src/instantiation/DomainEntity';
 
 import type { Ref } from './Ref.type';
 

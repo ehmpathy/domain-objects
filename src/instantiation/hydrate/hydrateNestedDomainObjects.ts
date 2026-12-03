@@ -1,9 +1,9 @@
 import { ConstraintError } from 'helpful-errors';
 import { omit } from 'type-fns';
 
-import type { DomainObjectConstructor } from '@src/instantiation/DomainObjectConstructor';
-import { isOfDomainObject } from '@src/instantiation/inherit/isOfDomainObject';
-import { getSchemaFit } from '@src/instantiation/validate/getSchemaFit';
+import type { DomainObjectConstructor } from '@/src/instantiation/DomainObjectConstructor';
+import { isOfDomainObject } from '@/src/instantiation/inherit/isOfDomainObject';
+import { getSchemaFit } from '@/src/instantiation/validate/getSchemaFit';
 
 const isArray = <T>(val: T | Array<T>): val is Array<T> => Array.isArray(val);
 

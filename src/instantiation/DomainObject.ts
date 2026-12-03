@@ -1,11 +1,11 @@
 import {
   type DomainObjectContract,
   getContract,
-} from '@src/manipulation/getContract';
+} from '@/src/manipulation/getContract';
 import {
   type WithImmute,
   withImmute,
-} from '@src/manipulation/immute/withImmute';
+} from '@/src/manipulation/immute/withImmute';
 
 import type { DomainObjectShape } from './DomainObjectShape';
 import { hydrateNestedDomainObjects } from './hydrate/hydrateNestedDomainObjects';
