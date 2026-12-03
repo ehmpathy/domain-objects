@@ -1,10 +1,10 @@
 import { UnexpectedCodePathError } from 'helpful-errors';
 import { pick } from 'type-fns';
 
-import { assertDomainObjectIsSafeToManipulate } from '@src/constraints/assertDomainObjectIsSafeToManipulate';
-import type { DomainEntity } from '@src/instantiation/DomainEntity';
-import { isOfDomainEntity } from '@src/instantiation/inherit/isOfDomainEntity';
-import { isOfDomainObject } from '@src/instantiation/inherit/isOfDomainObject';
+import { assertDomainObjectIsSafeToManipulate } from '@/src/constraints/assertDomainObjectIsSafeToManipulate';
+import type { DomainEntity } from '@/src/instantiation/DomainEntity';
+import { isOfDomainEntity } from '@/src/instantiation/inherit/isOfDomainEntity';
+import { isOfDomainObject } from '@/src/instantiation/inherit/isOfDomainObject';
 
 import { DomainEntityUpdatablePropertiesMustBeDefinedError } from './DomainEntityUpdatablePropertiesMustBeDefinedError';
 

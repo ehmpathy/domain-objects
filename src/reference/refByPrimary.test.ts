@@ -1,7 +1,7 @@
 import type { HasMetadata } from 'type-fns';
 
-import { DomainEntity } from '@src/instantiation/DomainEntity';
-import type { RefByPrimary } from '@src/instantiation/RefByPrimary';
+import { DomainEntity } from '@/src/instantiation/DomainEntity';
+import type { RefByPrimary } from '@/src/instantiation/RefByPrimary';
 
 import { refByPrimary } from './refByPrimary';
 

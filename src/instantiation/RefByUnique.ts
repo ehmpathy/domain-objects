@@ -1,8 +1,8 @@
 /* eslint-disable @typescript-eslint/no-redeclare */
 
-import type { DomainObjectShape, Refable } from '@src/reference/Refable';
-import type { RefByUnique as RefByUniqueType } from '@src/reference/RefByUnique.type';
-import { refByUnique } from '@src/reference/refByUnique';
+import type { DomainObjectShape, Refable } from '@/src/reference/Refable';
+import type { RefByUnique as RefByUniqueType } from '@/src/reference/RefByUnique.type';
+import { refByUnique } from '@/src/reference/refByUnique';
 
 import { DomainLiteral } from './DomainLiteral';
 import { isOfDomainEntity } from './inherit/isOfDomainEntity';

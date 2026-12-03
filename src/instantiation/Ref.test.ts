@@ -1,6 +1,6 @@
-import { omitReadonly } from '@src/manipulation/omitReadonly';
-import { isRefByPrimary } from '@src/reference/isRefByPrimary';
-import { isRefByUnique } from '@src/reference/isRefByUnique';
+import { omitReadonly } from '@/src/manipulation/omitReadonly';
+import { isRefByPrimary } from '@/src/reference/isRefByPrimary';
+import { isRefByUnique } from '@/src/reference/isRefByUnique';
 
 import { DomainEntity } from './DomainEntity';
 import { DomainLiteral } from './DomainLiteral';

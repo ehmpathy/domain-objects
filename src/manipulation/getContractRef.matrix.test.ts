@@ -1,14 +1,14 @@
 import { given, then, when } from 'test-fns';
 import { z } from 'zod';
 
-import { DomainEntity } from '@src/instantiation/DomainEntity';
-import { DomainLiteral } from '@src/instantiation/DomainLiteral';
-import { RefByPrimary } from '@src/instantiation/RefByPrimary';
-import type { Ref } from '@src/reference/Ref.type';
-import type { Refable } from '@src/reference/Refable';
-import type { RefByPrimary as RefByPrimaryType } from '@src/reference/RefByPrimary.type';
-import type { RefByUnique as RefByUniqueType } from '@src/reference/RefByUnique.type';
-import { refByUnique } from '@src/reference/refByUnique';
+import { DomainEntity } from '@/src/instantiation/DomainEntity';
+import { DomainLiteral } from '@/src/instantiation/DomainLiteral';
+import { RefByPrimary } from '@/src/instantiation/RefByPrimary';
+import type { Ref } from '@/src/reference/Ref.type';
+import type { Refable } from '@/src/reference/Refable';
+import type { RefByPrimary as RefByPrimaryType } from '@/src/reference/RefByPrimary.type';
+import type { RefByUnique as RefByUniqueType } from '@/src/reference/RefByUnique.type';
+import { refByUnique } from '@/src/reference/refByUnique';
 
 /**
  * .what = the exhaustive edge matrix for the `.ref` surface — tables **A, B, E, F, G** of the vision

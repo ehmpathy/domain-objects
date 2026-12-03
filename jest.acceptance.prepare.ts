@@ -28,8 +28,8 @@ import { useWakeOfLivedb } from './src/.test/useWakeOfLivedb';
  *   - `globalConfig` is FORWARDED to autoprune unchanged: test-fns reads its `globalTeardown`
  *     slot to detect the half-wired state, and a dropped/defaulted arg would falsely accuse a
  *     correctly-wired consumer (see test-fns autoprune.setup.jest .note).
- * .note = each util is imported by RELATIVE path, never the `@src` alias — a globalSetup is
- *         loaded by node's plain require BEFORE jest's moduleNameMapper exists, so `@src` here
+ * .note = each util is imported by RELATIVE path, never the `@/` alias — a globalSetup is
+ *         loaded by node's plain require BEFORE jest's moduleNameMapper exists, so `@/` here
  *         fails with `Cannot find module` and kills the run at startup (the same trap test-fns'
  *         own autoprune.setup.jest documents).
  */
@@ -43,9 +43,10 @@ export default async (globalConfig: { globalTeardown?: string | null }): Promise
   // the one cluster either access reaches; only prod is self-contained and never woken.
   await useWakeOfLivedb({ env: 'prep', reaches: 'via-tunnel' });
 
-  // source the credentials for the run's access once for the run; `strict` fails fast if keyrack
-  // is locked or a key is absent
-  useKeyrack({ env: access, mode: 'strict' });
+  // source the credentials for the run's access once for the run; useKeyrack decides the mode:
+  // strict only when declapract.use.yml declares an awsAccountId, else lenient, so a role key no
+  // suite reads (e.g. OPENROUTER_API_KEY) never halts the run
+  useKeyrack({ env: access });
 
   await autopruneSetup(globalConfig);
 };

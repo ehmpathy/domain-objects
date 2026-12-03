@@ -2,7 +2,7 @@ import Joi from 'joi';
 import { getError, given, then, when } from 'test-fns';
 import { z } from 'zod';
 
-import { DomainObject } from '@src/instantiation/DomainObject';
+import { DomainObject } from '@/src/instantiation/DomainObject';
 
 import {
   hydrateNestedDomainObjects,

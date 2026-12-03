@@ -1,6 +1,6 @@
 import { given, then, when } from 'test-fns';
 
-import * as domainObjects from '@src/index';
+import * as domainObjects from '@/src/index';
 
 /**
  * .what = the clamp on this package's PUBLIC SURFACE — the export inventory of `src/index.ts`
@@ -26,7 +26,7 @@ import * as domainObjects from '@src/index';
  *   `*.roundtrip.acceptance.test.ts` suites, which reach the deliverable through this same barrel.
  * .note = ⚠️ this sees VALUE exports only. `export type { … }` is erased at runtime, so the type
  *   half of the barrel cannot appear here. those are clamped instead by the test files that import
- *   them **from `@src/index`** (rather than from their source file) — a removed type export breaks
+ *   them **from `@/src/index`** (rather than from their source file) — a removed type export breaks
  *   `tsc` there. keep that habit: import a public type from the barrel in at least one test.
  * .note = an intentional surface change SHOULD update this snapshot. the snapshot is not a veto —
  *   it is the diff line that makes a reviewer look.

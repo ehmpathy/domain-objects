@@ -1,10 +1,10 @@
 import { startDurationStopwatch } from '@ehmpathy/uni-time';
 import Joi from 'joi';
 
-import { DomainEntity } from '@src/instantiation/DomainEntity';
-import { DomainLiteral } from '@src/instantiation/DomainLiteral';
-import { getUniqueIdentifier } from '@src/manipulation/getUniqueIdentifier';
-import type { WithImmute } from '@src/manipulation/immute/withImmute';
+import { DomainEntity } from '@/src/instantiation/DomainEntity';
+import { DomainLiteral } from '@/src/instantiation/DomainLiteral';
+import { getUniqueIdentifier } from '@/src/manipulation/getUniqueIdentifier';
+import type { WithImmute } from '@/src/manipulation/immute/withImmute';
 
 import { deserialize } from './deserialize';
 /* eslint-disable no-useless-escape */

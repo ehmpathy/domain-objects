@@ -1,7 +1,7 @@
 import {
   DomainLiteral,
   MARK_AS_DOMAIN_LITERAL,
-} from '@src/instantiation/DomainLiteral';
+} from '@/src/instantiation/DomainLiteral';
 
 /**
  * .what = checks if an object is an instance of DomainLiteral

@@ -1,0 +1,15 @@
+slug: 'drive-declapract-upgrade-route'
+source: 'peer:human'
+status:
+  choice: 'blocked'
+  reason: '3.3 needs a commit grant (human): rhx git.commit.uses allow'
+updatedAt: '2026-12-02'
+why:
+  ask: 'drive the route; you can do it! drive on, fulcrum, and converge'
+  purpose: 'land the latest declapract best practices on domain-objects without a human hand on each stone'
+  benefit: 'the repo stays on current practs, typescript 7, and the guard-based branch protection'
+what:
+  outcome: 'route v2026_12_02.declapract.upgrade driven to completion; every defect fixed or escalated with a runnable ask'
+how:
+  task: 'drive each stone; best-guess forks as fulcrums; halt only on a wall the driver may not cross'
+  gate: 'rhx route.drive reports the route complete'
