@@ -1,0 +1,14 @@
+slug: 'release-declapract-upgrade'
+source: 'peer:human'
+status:
+  choice: 'fulfilled'
+  reason: 'v0.35.1 published; npm latest = 0.35.1; github release v0.35.1'
+why:
+  ask: 'release pr 146 into prod, watch to the publish, report the version'
+  purpose: 'the upgrade only helps consumers once published'
+  benefit: 'consumers get current practs via npm'
+what:
+  outcome: 'domain-objects published to npm at the new version'
+how:
+  task: 'git.release --into prod --apply; watch the release pr and publish run directly'
+  gate: 'npm dist-tags latest equals the new version'
