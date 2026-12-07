@@ -1,0 +1,14 @@
+slug: 'close-out-tree-for-fell'
+source: 'peer:human'
+status:
+  choice: 'fulfilled'
+  reason: '8 dreams name owners; 18 asks covered; records committed locally; not pushed, per the order'
+why:
+  ask: 'close out this tree for a fell: dreams name owners, asks settled and recorded, no box-local change; commit locally, no push'
+  purpose: 'the grove disk is red; the tree is to be felled'
+  benefit: 'no record is lost when the tree is removed'
+what:
+  outcome: 'every dream names its owner, every ask settled, records committed locally, tree clean'
+how:
+  task: 'check dream owners; cover each ask with a goal; git.commit.set --mode apply with no push'
+  gate: 'git status --short is empty and goal.triage.infer shows 0 uncovered'
