@@ -3,7 +3,7 @@
   "author": "ehmpathy",
   "description": "A simple, convenient way to represent domain objects, leverage domain knowledge, and add runtime validation in your code base.",
   "private": false,
-  "version": "0.35.0",
+  "version": "0.35.1",
   "repository": "ehmpathy/domain-objects",
   "homepage": "https://github.com/ehmpathy/domain-objects",
   "keywords": [
