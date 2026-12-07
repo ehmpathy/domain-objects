@@ -1,0 +1,14 @@
+slug: 'fill-seaturtle-github-token'
+source: 'peer:human'
+status:
+  choice: 'blocked'
+  reason: 'a keyrack fill is a human act; the agent never fills secrets'
+why:
+  ask: 'git.pull.watch paused: github token not filled (pasted notice)'
+  purpose: 'the pr watch daemon and seaturtle pr opens need the token'
+  benefit: 'pr watches resume; no as-human fallback needed'
+what:
+  outcome: 'EHMPATHY_SEATURTLE_GITHUB_TOKEN filled and unlocked on this host'
+how:
+  task: 'a human runs rhx keyrack fill --owner ehmpath --env prep --key EHMPATHY_SEATURTLE_GITHUB_TOKEN, then unlock'
+  gate: 'git.pull.watch no longer reports paused: token absent'

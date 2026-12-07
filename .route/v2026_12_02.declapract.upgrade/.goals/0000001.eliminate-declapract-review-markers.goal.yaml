@@ -1,0 +1,14 @@
+slug: 'eliminate-declapract-review-markers'
+source: 'peer:human'
+status:
+  choice: 'fulfilled'
+  reason: '0 before, 0 after; recorded in the 3.3 yield'
+why:
+  ask: 'eliminate every @declapract:review marker in this branch; report count before and after'
+  purpose: 'markers left in source ship unreviewed practice output'
+  benefit: 'the upgrade pr carries no unresolved practice notes'
+what:
+  outcome: 'grepsafe finds 0 markers in source'
+how:
+  task: 'grep source, resolve each marker in code or remove with a why and a reseed dream'
+  gate: 'rhx grepsafe --pattern ''@declapract:review'' --path . finds 0 in source'

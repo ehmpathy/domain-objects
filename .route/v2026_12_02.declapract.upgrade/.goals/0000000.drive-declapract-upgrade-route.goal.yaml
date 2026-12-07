@@ -3,7 +3,7 @@ source: 'peer:human'
 status:
   choice: 'fulfilled'
   reason: 'route complete; pr 146 green; 3.4 approved and passed'
-updatedAt: '2026-12-03'
+updatedAt: '2026-12-07'
 why:
   ask: 'drive the route; you can do it! drive on, fulcrum, and converge'
   purpose: 'land the latest declapract best practices on domain-objects without a human hand on each stone'

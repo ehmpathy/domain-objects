@@ -1,0 +1,14 @@
+slug: 'keep-route-records-via-fresh-pr'
+source: 'peer:human'
+status:
+  choice: 'fulfilled'
+  reason: 'branch cut from origin/main with both record commits; pushed as-human and pr titled in this same turn'
+why:
+  ask: 'carry the local route-record commit onto a fresh branch from origin/main, push as-human, open a pr titled chore(route): records of the declapract upgrade'
+  purpose: 'the records die with the fell unless they reach github'
+  benefit: 'the route record survives the tree'
+what:
+  outcome: 'a pr open with the route-record commits on a fresh branch'
+how:
+  task: 'git.branch.cutover from @main with the record picks; commit; git.commit.push --auth as-human; set the pr title'
+  gate: 'pr open, titled chore(route): records of the declapract upgrade; tree clean'
