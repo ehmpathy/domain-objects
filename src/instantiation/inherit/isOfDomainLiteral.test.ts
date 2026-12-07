@@ -1,5 +1,5 @@
-import { DomainEntity } from '@src/instantiation/DomainEntity';
-import { DomainLiteral } from '@src/instantiation/DomainLiteral';
+import { DomainEntity } from '@/src/instantiation/DomainEntity';
+import { DomainLiteral } from '@/src/instantiation/DomainLiteral';
 
 import { isOfDomainLiteral } from './isOfDomainLiteral';
 

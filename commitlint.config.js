@@ -7,8 +7,9 @@ module.exports = {
     // line. keep body lines aligned with the 140-char header cap so a long
     // header can never fail the release-branch commit lint.
     'body-max-line-length': [1, 'always', 140],
-    // the same allowance for the footer: a long `Co-Authored-By:` or `Refs:` trailer
-    // must never fail a commit lint the body rule would pass
+    // the same allowance for the footer: commitlint reads every line after the first
+    // `#NNN` ref or `BREAKING CHANGE:` line as footer, so a squash bullet below a
+    // `closes #NNN` must never fail a commit lint the body rule would pass
     'footer-max-line-length': [1, 'always', 140],
     'type-enum': [
       2,
@@ -20,7 +21,7 @@ module.exports = {
         // 'docs', // prefer fix(docs): instead of docs
         'chore',
         'revert',
-        'cont', // continue progress within a p
+        'cont', // continue progress within a pr
       ],
     ],
     // forbid ! prefix (use break: instead)

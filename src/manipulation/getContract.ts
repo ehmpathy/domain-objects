@@ -1,15 +1,15 @@
 import { ConstraintError } from 'helpful-errors';
 import type { ZodType } from 'zod';
 
-import type { DomainObjectConstructor } from '@src/instantiation/DomainObjectConstructor';
+import type { DomainObjectConstructor } from '@/src/instantiation/DomainObjectConstructor';
 import {
   isZodSchema,
   isZodSchemaWithMeta,
-} from '@src/instantiation/validate/validate';
-import type { Ref } from '@src/reference/Ref.type';
-import type { Refable } from '@src/reference/Refable';
-import type { RefByPrimary } from '@src/reference/RefByPrimary.type';
-import type { RefByUnique } from '@src/reference/RefByUnique.type';
+} from '@/src/instantiation/validate/validate';
+import type { Ref } from '@/src/reference/Ref.type';
+import type { Refable } from '@/src/reference/Refable';
+import type { RefByPrimary } from '@/src/reference/RefByPrimary.type';
+import type { RefByUnique } from '@/src/reference/RefByUnique.type';
 
 import { assertKeysInSchemaShape } from './assertKeysInSchemaShape';
 import type { DomainObjectClass } from './DomainObjectClass';

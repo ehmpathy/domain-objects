@@ -1,8 +1,8 @@
 import Joi from 'joi';
 
-import { DomainEntity } from '@src/instantiation/DomainEntity';
-import { DomainEvent } from '@src/instantiation/DomainEvent';
-import { DomainLiteral } from '@src/instantiation/DomainLiteral';
+import { DomainEntity } from '@/src/instantiation/DomainEntity';
+import { DomainEvent } from '@/src/instantiation/DomainEvent';
+import { DomainLiteral } from '@/src/instantiation/DomainLiteral';
 
 import { omitReadonly } from './omitReadonly';
 import { serialize } from './serde/serialize';

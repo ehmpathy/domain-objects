@@ -2,7 +2,7 @@ import {
   MARK_AS_DOMAIN_ENTITY,
   MARK_AS_DOMAIN_EVENT,
   MARK_AS_DOMAIN_LITERAL,
-} from '@src/instantiation/markers';
+} from '@/src/instantiation/markers';
 
 import type { DomainObjectKind } from './DomainObjectPragma';
 

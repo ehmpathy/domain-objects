@@ -1,4 +1,4 @@
-import { MARK_AS_DOMAIN_OBJECT } from '@src/instantiation/markers';
+import { MARK_AS_DOMAIN_OBJECT } from '@/src/instantiation/markers';
 
 /**
  * .what = checks if input is a DomainObject (class or instance)

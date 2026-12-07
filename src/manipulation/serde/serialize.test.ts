@@ -1,9 +1,9 @@
 import { getUuid as uuid } from 'uuid-fns';
 
-import { DomainObjectNotSafeToManipulateError } from '@src/constraints/assertDomainObjectIsSafeToManipulate';
-import { DomainObject } from '@src/index';
-import { DomainEntity } from '@src/instantiation/DomainEntity';
-import { DomainLiteral } from '@src/instantiation/DomainLiteral';
+import { DomainObjectNotSafeToManipulateError } from '@/src/constraints/assertDomainObjectIsSafeToManipulate';
+import { DomainObject } from '@/src/index';
+import { DomainEntity } from '@/src/instantiation/DomainEntity';
+import { DomainLiteral } from '@/src/instantiation/DomainLiteral';
 
 /* eslint-disable no-useless-escape */
 import { serialize } from './serialize';
@@ -19,8 +19,11 @@ describe('serialize', () => {
       expect(serial).toEqual('821');
     });
     it('should serialize dates', () => {
-      const serial = serialize(new Date('2020-08-21 00:00:00'));
-      expect(serial).toContain('Fri Aug 21 2020 00:00:00');
+      // local midnight, built from parts, so no stamp sits in source
+      const date = new Date(2020, 7, 21);
+      const serial = serialize(date);
+      expect(serial).toContain('Fri Aug 21 2020');
+      expect(serial).toContain(date.toString());
     });
     it('should serialize undefined', () => {
       const serial = serialize(undefined);

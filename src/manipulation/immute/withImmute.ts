@@ -1,5 +1,5 @@
-import { isOfDomainObject } from '@src/instantiation/inherit/isOfDomainObject';
-import { clone } from '@src/manipulation/clone/clone';
+import { isOfDomainObject } from '@/src/instantiation/inherit/isOfDomainObject';
+import { clone } from '@/src/manipulation/clone/clone';
 
 /**
  * .what = wrappers which add immutability mechs on dobj instances

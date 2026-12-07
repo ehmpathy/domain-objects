@@ -1,7 +1,7 @@
-import type { DomainEntity } from '@src/instantiation/DomainEntity';
-import type { DomainObject } from '@src/instantiation/DomainObject';
-import { isOfDomainEntity } from '@src/instantiation/inherit/isOfDomainEntity';
-import { isOfDomainObject } from '@src/instantiation/inherit/isOfDomainObject';
+import type { DomainEntity } from '@/src/instantiation/DomainEntity';
+import type { DomainObject } from '@/src/instantiation/DomainObject';
+import { isOfDomainEntity } from '@/src/instantiation/inherit/isOfDomainEntity';
+import { isOfDomainObject } from '@/src/instantiation/inherit/isOfDomainObject';
 
 import { getMetadataKeys } from './getMetadataKeys';
 

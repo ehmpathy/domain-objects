@@ -1,5 +1,5 @@
-import { DomainEntity } from '@src/instantiation/DomainEntity';
-import { DomainEvent } from '@src/instantiation/DomainEvent';
+import { DomainEntity } from '@/src/instantiation/DomainEntity';
+import { DomainEvent } from '@/src/instantiation/DomainEvent';
 
 import { isOfDomainEvent } from './isOfDomainEvent';
 

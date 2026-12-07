@@ -8,7 +8,7 @@ import {
   type DomainObjectPragmaRef,
   refByPrimary,
   refByUnique,
-} from '@src/index';
+} from '@/src/index';
 
 /**
  * .what = the cross-service reference roundtrip journey `.contract().ref` exists to enable: an upstream

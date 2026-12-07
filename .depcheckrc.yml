@@ -30,8 +30,12 @@ ignores:
   - test-fns
   - type-fns
   - yaml
+  - "@/*"
+  - "@/.*"
 ignorePatterns:
   - .agent/.actors
   - .claude
   - .agent/repo=*
   - "!.agent/repo=.this"
+  - .agent/.cache
+  - .temp

@@ -6,11 +6,11 @@ import { z } from 'zod';
 
 // import the published type from the package barrel (not the internal file) so these
 // conformance tests also verify ask-1's deliverable: the type is reachable from the public api
-import type { DomainObjectKind, DomainObjectPragma } from '@src/index';
-import { DomainEntity } from '@src/instantiation/DomainEntity';
-import { DomainEvent } from '@src/instantiation/DomainEvent';
-import { DomainLiteral } from '@src/instantiation/DomainLiteral';
-import { DomainObject } from '@src/instantiation/DomainObject';
+import type { DomainObjectKind, DomainObjectPragma } from '@/src/index';
+import { DomainEntity } from '@/src/instantiation/DomainEntity';
+import { DomainEvent } from '@/src/instantiation/DomainEvent';
+import { DomainLiteral } from '@/src/instantiation/DomainLiteral';
+import { DomainObject } from '@/src/instantiation/DomainObject';
 
 import { getContract } from './getContract';
 

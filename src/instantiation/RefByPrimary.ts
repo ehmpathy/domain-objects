@@ -1,9 +1,9 @@
 /* eslint-disable @typescript-eslint/no-redeclare */
 import { BadRequestError } from 'helpful-errors';
 
-import type { DomainObjectShape, Refable } from '@src/reference/Refable';
-import type { RefByPrimary as RefByPrimaryType } from '@src/reference/RefByPrimary.type';
-import { refByPrimary } from '@src/reference/refByPrimary';
+import type { DomainObjectShape, Refable } from '@/src/reference/Refable';
+import type { RefByPrimary as RefByPrimaryType } from '@/src/reference/RefByPrimary.type';
+import { refByPrimary } from '@/src/reference/refByPrimary';
 
 import { DomainLiteral } from './DomainLiteral';
 import { isOfDomainEntity } from './inherit/isOfDomainEntity';

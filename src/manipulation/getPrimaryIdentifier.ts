@@ -1,14 +1,14 @@
 import { BadRequestError, UnexpectedCodePathError } from 'helpful-errors';
 import { pick } from 'type-fns';
 
-import { assertDomainObjectIsSafeToManipulate } from '@src/constraints/assertDomainObjectIsSafeToManipulate';
-import type { DomainEntity } from '@src/instantiation/DomainEntity';
-import type { DomainEvent } from '@src/instantiation/DomainEvent';
-import type { DomainLiteral } from '@src/instantiation/DomainLiteral';
-import { isOfDomainEntity } from '@src/instantiation/inherit/isOfDomainEntity';
-import { isOfDomainEvent } from '@src/instantiation/inherit/isOfDomainEvent';
-import { isOfDomainLiteral } from '@src/instantiation/inherit/isOfDomainLiteral';
-import { isOfDomainObject } from '@src/instantiation/inherit/isOfDomainObject';
+import { assertDomainObjectIsSafeToManipulate } from '@/src/constraints/assertDomainObjectIsSafeToManipulate';
+import type { DomainEntity } from '@/src/instantiation/DomainEntity';
+import type { DomainEvent } from '@/src/instantiation/DomainEvent';
+import type { DomainLiteral } from '@/src/instantiation/DomainLiteral';
+import { isOfDomainEntity } from '@/src/instantiation/inherit/isOfDomainEntity';
+import { isOfDomainEvent } from '@/src/instantiation/inherit/isOfDomainEvent';
+import { isOfDomainLiteral } from '@/src/instantiation/inherit/isOfDomainLiteral';
+import { isOfDomainObject } from '@/src/instantiation/inherit/isOfDomainObject';
 
 import { DomainEntityPrimaryKeysMustBeDefinedError } from './DomainEntityPrimaryKeysMustBeDefinedError';
 

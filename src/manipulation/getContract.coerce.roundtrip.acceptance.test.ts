@@ -9,7 +9,7 @@ import {
   DomainLiteral,
   type DomainObjectContract,
   type DomainObjectPragma,
-} from '@src/index';
+} from '@/src/index';
 
 /**
  * .what = the coerce journey `.contract()` exists to enable, end to end and through the public
@@ -129,7 +129,7 @@ describe('getContract coerce roundtrip (acceptance)', () => {
           // ⚠️ this is a TYPE clamp with a runtime body only so jest has a case to run.
           // `index.test.ts` documents the house convention: a public *type* export vanishes from
           // the runtime snapshot, so the only clamp that goes red when one is dropped from the
-          // barrel is a `tsc` on a test that imports it from `@src/index`. `DomainObjectPragma`
+          // barrel is a `tsc` on a test that imports it from `@/src/index`. `DomainObjectPragma`
           // already followed it (see `readPragma` above); the two types THIS feature adds —
           // `ContractOf` and `DomainObjectContract` — did not, so a dropped export would have
           // surfaced first in a downstream consumer's build rather than in ours.
